@@ -124,7 +124,9 @@ BuildID[sha1]=d5731fc7d3eef46dc0961f6cbc0c1486cf1287dc, not stripped
 ```
 
 ### Testing
-TODO
+Connect the phone to the PC. Open the **file manager** and enter into the **Download** directory (in the phone). Drag or copy the **hello_world** file. 
+
+
 
 ## Author
 
