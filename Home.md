@@ -152,7 +152,7 @@ phablet@ubuntu-phablet:~/Downloads$
 ```
 Now open the local terminal in the phone and execute it:
 
-
+![](https://github.com/Obijuan/Ubuntu-phone-crosscompilation/raw/master/doc/ubuntu-phone-hello-world-3.png)
 
 ## Author
 
