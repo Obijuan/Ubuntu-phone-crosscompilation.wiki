@@ -126,6 +126,32 @@ BuildID[sha1]=d5731fc7d3eef46dc0961f6cbc0c1486cf1287dc, not stripped
 ### Testing
 Connect the phone to the PC. Open the **file manager** and enter into the **Download** directory (in the phone). Drag or copy the **hello_world** file. 
 
+![](https://github.com/Obijuan/Ubuntu-phone-crosscompilation/raw/master/doc/ubuntu-phone-hello-world-2.png)
+
+* **Open the phablet-shell**:
+
+Enter into the Download directory. Give execution permissions to the hello_word file and execute it!
+
+```
+phablet@ubuntu-phablet:~$ cd Downloads/
+phablet@ubuntu-phablet:~/Downloads$ chmod a+x hello_world 
+phablet@ubuntu-phablet:~/Downloads$ ./hello_world 
+
+Hellow world!!!!
+...from the BQ Aquaris 4.5 Ubuntu phone :-)
+
+phablet@ubuntu-phablet:~/Downloads$
+```
+
+It is **NOT** possible to execute the program from the **Local terminal in Ubuntu phone** (due to the apparmor configuration). For running locally copy the hello_world into the /usr/local/bin folder:
+
+```
+phablet@ubuntu-phablet:~/Downloads$ sudo cp hello_world /usr/local/bin
+[sudo] password for phablet: 
+phablet@ubuntu-phablet:~/Downloads$
+```
+Now open the local terminal in the phone and execute it:
+
 
 
 ## Author
