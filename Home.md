@@ -5,7 +5,7 @@
 ## Introduction
 
 Example on how to compile a **hello world C program** from a GNU/Linux host (Ubuntu 15.10) to an [BQ Aquaris 4.5 Ubuntu Phone](https://store.bq.com/gl/ubuntu-edition-e5)
-
+https://github.com/Obijuan/Ubuntu-phone-crosscompilation/raw/master/doc/ubuntu-phone-hello-world-3.png
 ## Installing the tools for working with the ubuntu phone
 
 [Follow these instructions for installing some tools for working with the ubuntu phone](http://www.iearobotics.com/wiki/index.php?title=Videoblog#7_Instalacion_y_configuraci.C3.B3n_de_herramientas_del_escritorio_para_frikear_con_el_BQ_Aquaris_E4.5_Ubuntu_Edition) (In spanish).  A brief summary is given bellow:
@@ -43,7 +43,7 @@ and then:
 
 ```
 $ phablet-shell
-```
+```https://github.com/Obijuan/Ubuntu-phone-crosscompilation/raw/master/doc/ubuntu-phone-hello-world-3.png
 
 ## Ubuntu phone architecture
 
@@ -92,7 +92,7 @@ The compiler we need for cross-compilation is: **arm-linux-gnueabihf-gcc**
 
 For installing from Ubuntu 15.10 type the following command:
 ```
-sudo apt-get install gcc-5-arm-linux-gnueabihf
+$ sudo apt-get install gcc-5-arm-linux-gnueabihf
 ```
 
 ## Hello-world example
@@ -109,6 +109,22 @@ $ git clone https://github.com/Obijuan/Ubuntu-phone-crosscompilation.git
 ```
 $ cd Ubuntu-phone-crosscompilation/hello_world
 ```
+
+* **This is the hello world program**:
+``` c
+//--------------------------------------
+//-- Hello world program
+//--------------------------------------
+
+#include <stdio.h>
+
+int main() {
+    printf("\nHellow world!!!!\n");
+    printf("...from the BQ Aquaris 4.5 Ubuntu phone :-)\n\n");
+    return 0;
+}
+```
+
 * **Cross-compile it**:
 ```
 $ make
