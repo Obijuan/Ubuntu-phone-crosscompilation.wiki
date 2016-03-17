@@ -4,8 +4,7 @@
 
 ## Introduction
 
-TODO
-
+Example on how to compile a **hello world C program** from a GNU/Linux host (Ubuntu 15.10) to an [BQ Aquaris 4.5 Ubuntu Phone](https://store.bq.com/gl/ubuntu-edition-e5)
 
 ## Installing the tools for cross-compilation
 
