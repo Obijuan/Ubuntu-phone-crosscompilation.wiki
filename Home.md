@@ -47,6 +47,45 @@ $ phablet-shell
 
 ## Ubuntu phone architecture
 
+Let's get some information about the ubuntu installed on the phone. Execute phablet-shell to access the phone terminal:
+```
+$ phablet-shell 
+Host [localhost]:2222 not found in /home/obijuan/.ssh/known_hosts
+Warning: Permanently added '[localhost]:2222' (RSA) to the list of known hosts.
+Welcome to Ubuntu 15.04 (GNU/Linux 3.4.67 armv7l)
+
+ * Documentation:  https://help.ubuntu.com/
+Last login: Thu Mar 17 11:21:40 2016 from localhost.localdomain
+phablet@ubuntu-phablet:~$
+```
+Let's collect some information:
+
+* **Kernel version**:
+```
+phablet@ubuntu-phablet:~$ uname -a
+Linux ubuntu-phablet 3.4.67 #1 SMP PREEMPT Fri Jan 8 11:44:28 UTC 2016 efc96d8 armv7l armv7l armv7l GNU/Linux
+```
+
+* **Ubuntu version**:
+```
+phablet@ubuntu-phablet:~$ lsb_release -sd
+Ubuntu 15.04
+```
+
+*  **Architecture**:
+
+Executing the **ldd command** on the cat binary file will show us the used libraries, which has the prefix that indicate the architecture:
+
+```
+phablet@ubuntu-phablet:~$ ldd /bin/cat
+	libc.so.6 => /lib/arm-linux-gnueabihf/libc.so.6 (0xb6ec8000)
+	/lib/ld-linux-armhf.so.3 (0xb6fc8000)
+```
+
+The compiler prefix is the text in bold:
+
+libc.so.6 => /lib/**arm-linux-gnueabihf**/libc.so.6 (0xb6ec8000)
+
 ## Installing the tools for cross-compilation
 
 Compiler: arm-linux-gnueabihf-gcc
