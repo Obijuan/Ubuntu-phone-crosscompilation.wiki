@@ -61,35 +61,16 @@ phablet@ubuntu-phablet:~$
 Let's collect some information:
 
 * **Kernel version**:
+
 ```
 phablet@ubuntu-phablet:~$ uname -a
 Linux ubuntu-phablet 3.4.67 #1 SMP PREEMPT Fri Jan 8 11:44:28 UTC 2016 efc96d8 armv7l armv7l armv7l GNU/Linux
 ```
-//--------------------------------------
-//-- Hello world program
-//--------------------------------------
 
-#include <stdio.h>
-
-int main() {
-    printf("\nHellow world!!!!\n");
-    printf("...from the BQ Aquaris 4.5 Ubuntu phone :-)\n\n");
-    return 0;
-}
 * **Ubuntu version**:
 ```
 phablet@ubuntu-phablet:~$ lsb_release -sd
-Ubuntu 15.04//--------------------------------------
-//-- Hello world program
-//--------------------------------------
-
-#include <stdio.h>
-
-int main() {
-    printf("\nHellow world!!!!\n");
-    printf("...from the BQ Aquaris 4.5 Ubuntu phone :-)\n\n");
-    return 0;
-}
+Ubuntu 15.04
 ```
 
 *  **Architecture**:
@@ -132,6 +113,7 @@ $ cd Ubuntu-phone-crosscompilation/hello_world
 ```
 
 * **This is the hello world program**:
+
 ```c
 //--------------------------------------
 //-- Hello world program
