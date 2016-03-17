@@ -182,3 +182,7 @@ Now open the local terminal in the phone and execute it:
 ![](https://github.com/Obijuan/Ubuntu-phone-crosscompilation/raw/master/doc/bq-logo-cc-sa-small-150px.png)
 
 Licensed under [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/)
+
+## Links
+* [More information (Ubuntu wiki)](https://wiki.ubuntu.com/Touch/CrossCompile)
+* [More (Ubuntu wiki)](https://wiki.ubuntu.com/SimpleSbuild)
