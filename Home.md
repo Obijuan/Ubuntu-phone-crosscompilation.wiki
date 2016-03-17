@@ -97,6 +97,33 @@ sudo apt-get install gcc-5-arm-linux-gnueabihf
 
 ## Hello-world example
 
+### Cross-compilation
+
+Let's compile the hello world program
+
+* **Clone this repo**:
+```
+$ git clone https://github.com/Obijuan/Ubuntu-phone-crosscompilation.git
+```
+* **Enter into the example directory:**
+```
+$ cd Ubuntu-phone-crosscompilation/hello_world
+```
+* **Cross-compile it**:
+```
+$ make
+arm-linux-gnueabihf-gcc hello_world.c -o hello_world
+```
+
+* **Check the file**:
+```
+$ file hello_world
+hello_world: ELF 32-bit LSB executable, ARM, EABI5 version 1 (SYSV), dynamically linked, interpreter /lib/ld-linux-armhf.so.3, for GNU/Linux 2.6.32, BuildID[sha1]=d5731fc7d3eef46dc0961f6cbc0c1486cf1287dc, not stripped
+```
+
+### Testing
+
+
 ## Author
 
 * Juan González-Gómez (Obijuan)
