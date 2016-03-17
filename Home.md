@@ -33,7 +33,7 @@ The phone will be automatically restarted, but now the image will be mounted wit
 
 * **Remote access to the ubuntu Terminal from the PC**
 
-It is very useful the phablet-shell command that allow you to access to the ubuntu console from your pc. If it is the first time you access, first you should execute this command:
+It is very useful the **phablet-shell** command that allows you to access the ubuntu console from your pc. If it is the first time you access, first you should execute this command:
 
 ```
 $ ssh-keygen
