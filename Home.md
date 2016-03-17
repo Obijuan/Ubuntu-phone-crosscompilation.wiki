@@ -90,6 +90,10 @@ libc.so.6 => /lib/**arm-linux-gnueabihf**/libc.so.6 (0xb6ec8000)
 
 The compiler we need for cross-compilation is: **arm-linux-gnueabihf-gcc**
 
+For installing from Ubuntu 15.10 type the following command:
+```
+sudo apt-get install gcc-5-arm-linux-gnueabihf
+```
 
 ## Hello-world example
 
