@@ -88,7 +88,7 @@ libc.so.6 => /lib/**arm-linux-gnueabihf**/libc.so.6 (0xb6ec8000)
 
 ## Installing the tools for cross-compilation
 
-Compiler: arm-linux-gnueabihf-gcc
+The compiler we need for cross-compilation is: **arm-linux-gnueabihf-gcc**
 
 
 ## Hello-world example
